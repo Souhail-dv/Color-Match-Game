@@ -4,12 +4,18 @@
 
 /* Defining CSS variables for theme colors */
 :root {
-    --primary-color: #6366f1; /* Main theme color */
-    --secondary-color: #4f46e5; /* Secondary theme color */
-    --success-color: #22c55e; /* Green color for success messages */
-    --error-color: #ef4444; /* Red color for error messages */
-    --background-color: #f8fafc; /* Light background */
-    --text-color: #1e293b; /* Dark text color */
+    --primary-color: #6366f1;
+    /* Main theme color */
+    --secondary-color: #4f46e5;
+    /* Secondary theme color */
+    --success-color: #22c55e;
+    /* Green color for success messages */
+    --error-color: #ef4444;
+    /* Red color for error messages */
+    --background-color: #f8fafc;
+    /* Light background */
+    --text-color: #1e293b;
+    /* Dark text color */
 }
 
 /* Reset default styles and apply global styles */
@@ -17,20 +23,26 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box; /* Ensures width and height include padding/border */
-    font-family: 'Poppins', sans-serif; /* Apply 'Poppins' font globally */
+    box-sizing: border-box;
+    /* Ensures width and height include padding/border */
+    font-family: 'Poppins', sans-serif;
+    /* Apply 'Poppins' font globally */
 }
 
 /* Styling the body for full-page centering */
 body {
-    min-height: 100vh; /* Full height of viewport */
+    min-height: 100vh;
+    /* Full height of viewport */
     display: flex;
-    justify-content: center; /* Center horizontally */
-    align-items: center; /* Center vertically */
-    background: var(--background-color); /* Light background color */
+    justify-content: center;
+    /* Center horizontally */
+    align-items: center;
+    /* Center vertically */
+    background: var(--background-color);
+    /* Light background color */
 
     /* Adding a subtle radial gradient effect */
-    background-image: 
+    background-image:
         radial-gradient(at 40% 20%, rgba(99, 102, 241, 0.1) 0px, transparent 50%),
         radial-gradient(at 80% 0%, rgba(34, 197, 94, 0.1) 0px, transparent 50%),
         radial-gradient(at 0% 50%, rgba(239, 68, 68, 0.1) 0px, transparent 50%);
@@ -39,16 +51,20 @@ body {
 /* Main container for the game */
 .container {
     text-align: center;
-    background: rgba(255, 255, 255, 0.95); /* Slightly transparent white */
+    background: rgba(255, 255, 255, 0.95);
+    /* Slightly transparent white */
     padding: 3rem;
-    border-radius: 24px; /* Rounded corners */
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Soft shadow */
-    backdrop-filter: blur(10px); /* Glassmorphism effect */
+    border-radius: 24px;
+    /* Rounded corners */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    /* Soft shadow */
+    backdrop-filter: blur(10px);
+    /* Glassmorphism effect */
     border: 1px solid rgba(255, 255, 255, 0.2);
     max-width: 90%;
     width: 500px;
     margin: 2rem;
-  
+
 }
 
 /* Styling for the game title */
@@ -58,10 +74,11 @@ h1 {
     font-size: 2.5rem;
     font-weight: 700;
     background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-    -webkit-background-clip: text; /* Makes text gradient */
+    -webkit-background-clip: text;
+    /* Makes text gradient */
     -webkit-text-fill-color: transparent;
     position: relative;
-    
+
 }
 
 /* Underline effect for the title */
@@ -75,8 +92,9 @@ h1::after {
     height: 4px;
     background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
     border-radius: 2px;
-    
+
 }
+
 /* Styling the game area */
 .game-area {
     display: flex;
@@ -90,7 +108,9 @@ h1::after {
     width: 250px;
     height: 250px;
     border-radius: 20px;
+    margin-bottom: 1rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
 }
-
-
-
