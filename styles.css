@@ -114,3 +114,7 @@ h1::after {
     position: relative;
     overflow: hidden;
 }
+
+.color-display:hover {
+    transform: translateY(-5px);
+}
