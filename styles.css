@@ -119,3 +119,6 @@ h1::after {
     transform: translateY(-5px);
     box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
 }
+.color-display::after {
+    content: '';
+}
